@@ -1,0 +1,15 @@
+services:
+  wastelens:
+    build: .
+    ports:
+      - "4000:4000"
+    environment:
+      NODE_ENV: production
+      PORT: 4000
+      DATA_PATH: /app/data/losses.json
+    volumes:
+      - wastelens-data:/app/data
+    restart: unless-stopped
+
+volumes:
+  wastelens-data:

@@ -1,0 +1,9 @@
+node_modules/
+dist/
+server/data/
+.env
+.env.*
+!.env.example
+.github/modernize/
+.DS_Store
+Thumbs.db
