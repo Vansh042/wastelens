@@ -1,6 +1,7 @@
 node_modules/
 dist/
-server/data/
+server/data/losses.json
+
 .env
 .env.*
 !.env.example
