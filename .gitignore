@@ -8,3 +8,4 @@ server/data/losses.json
 .github/modernize/
 .DS_Store
 Thumbs.db
+server/data/*.db*
